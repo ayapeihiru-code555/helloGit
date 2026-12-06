@@ -5,3 +5,13 @@ ryohei-h
 
 c:\>git config --global user.email
 ayapei.hiru@gmail.com
+
+
+git remote add origin https://github.com/ayapeihiru-code555/helloGit.git
+
+D:\HIRU” \GitHub>git remote -v
+origin  https://github.com/ayapeihiru-code555/helloGit.git (fetch)
+origin  https://github.com/ayapeihiru-code555/helloGit.git (push)
+
+D:\HIRU” \GitHub>git branch
+* master
