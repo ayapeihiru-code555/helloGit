@@ -1,0 +1,7 @@
+https://github.com/ayapeihiru-code555/helloGit.git
+
+c:\>git config --global user.name
+ryohei-h
+
+c:\>git config --global user.email
+ayapei.hiru@gmail.com
